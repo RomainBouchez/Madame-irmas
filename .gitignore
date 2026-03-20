@@ -1,0 +1,62 @@
+# --- Dossiers projet ---
+/.claude
+/dataset-musique
+/raw
+/spectrograms
+/results
+/checkpoints
+/runs
+/logs
+/outputs
+
+# --- Environnement virtuel ---
+/venv
+/env
+/.venv
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.pyd
+*.pyo
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+*.ipynb
+
+# --- Modèles & données lourdes ---
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.pkl
+*.npy
+*.npz
+*.wav
+*.mp3
+*.flac
+*.ogg
+*.png
+*.jpg
+*.jpeg
+
+# --- IDE ---
+.vscode/
+.idea/
+*.code-workspace
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Divers ---
+*.log
+*.tmp
+*.bak
+.env

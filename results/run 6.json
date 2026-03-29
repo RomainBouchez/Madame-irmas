@@ -1,0 +1,49 @@
+{
+  "run_id": "20260327_161359",
+  "params": {
+    "model": {
+      "dropout_p": 0.6,
+      "batchnorm_channels": [
+        16,
+        32,
+        64
+      ],
+      "num_classes": 4,
+      "adaptive_pool_output": [
+        4,
+        4
+      ]
+    },
+    "training": {
+      "batch_size": 32,
+      "learning_rate": 0.001,
+      "weight_decay": 0.0005,
+      "num_epochs": 50,
+      "early_stopping_patience": 10,
+      "label_smoothing": 0.1,
+      "scheduler": "ReduceLROnPlateau",
+      "scheduler_patience": 3,
+      "scheduler_factor": 0.5,
+      "test_size": 0.2,
+      "random_state": 42
+    },
+    "specaugment": {
+      "freq_mask_param": 12,
+      "time_mask_param": 30,
+      "num_masks": 3
+    }
+  },
+  "training": {
+    "epochs": [],
+    "best_val_acc": null,
+    "stopped_at_epoch": null,
+    "total_params": null
+  },
+  "evaluation": {
+    "final_score": 0.705394,
+    "correct": 170,
+    "incorrect": 71,
+    "total": 241,
+    "objective_reached": true
+  }
+}

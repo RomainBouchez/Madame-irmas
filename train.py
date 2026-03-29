@@ -47,7 +47,7 @@ def main(logger=None):
     indices = list(range(len(full_dataset)))
     labels_list = [full_dataset[i][1] for i in indices]
     train_idx, val_idx = train_test_split(
-        indices, test_size=0.20, stratify=labels_list, random_state=42
+        indices, test_size=0.2, stratify=labels_list, random_state=42
     )
     print(f"Train: {len(train_idx)} | Val: {len(val_idx)}")
 

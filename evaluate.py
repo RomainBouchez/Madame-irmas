@@ -33,6 +33,7 @@ def evaluate(logger=None):
         for spec, target_labels, filename in test_loader:
             spec = spec.to(device)
             output = model(spec)  # (1, 4)
+
             predicted_idx = output.argmax(dim=1).item()
             predicted_class = IDX_TO_CLASS[predicted_idx]
 
